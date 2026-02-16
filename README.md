@@ -1,5 +1,7 @@
 # 📷 AI Scanner - Smart Recognition App
-
+<p align="center">
+  <img src="assets/images/scan.png" alt="Scanner Logo" width="400" />
+</p
 A powerful AI-powered scanner application built with Flutter & Gemini AI.
 
 **AI Scanner** is a smart mobile application that allows users to capture images and instantly analyze them using Google's Gemini AI. It identifies objects, provides detailed descriptions, and maintains a history of your scans.
@@ -20,7 +22,7 @@ The app focuses on speed, accuracy, and a premium user experience with support f
 
 | Home Screen | Scan Result | History |
 |:---:|:---:|:---:|
-| <img src="assets/images/scan.png" width="200" alt="Home"> | <img src="assets/images/scan.png" width="200" alt="Result"> | <img src="assets/images/scan.png" width="200" alt="History"> |
+| <img src="assets/images/home.jpg" width="200" alt="Home"> | <img src="assets/images/history.jpg" width="200" alt="Result"> | <img src="assets/images/result.jpg" width="200" alt="History"> |
 
 ## 🏗️ Architecture Overview
 
